@@ -1,0 +1,16 @@
+[Unit]
+Description=Tablet button remapper
+After=systemd-udev-settle.service
+Wants=systemd-udev-settle.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/remap
+Restart=on-failure
+RestartSec=3s
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=remap
+
+[Install]
+WantedBy=default.target
