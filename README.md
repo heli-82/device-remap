@@ -23,15 +23,13 @@ Remap listens for those device-specific events and re-emits them as regular keyb
 ```bash
 git clone https://github.com/heli-82/device-remap
 cd device-remap
-make
-sudo make install
+chmod +x install.sh
+./install.sh
 ```
 
 ## Running
 
-```bash
-sudo remap
-```
+As it is ment to be like driver, install script will add program to your `~/.local/bin` and its systemctl unit to `~/.config/systemd/user`, starting and enabling it  
 
 ## Supported Devices
 
